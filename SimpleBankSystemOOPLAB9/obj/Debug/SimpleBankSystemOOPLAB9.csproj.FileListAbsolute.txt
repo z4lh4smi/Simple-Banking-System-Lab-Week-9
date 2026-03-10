@@ -1,0 +1,7 @@
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\bin\Debug\SimpleBankSystemOOPLAB9.exe.config
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\bin\Debug\SimpleBankSystemOOPLAB9.exe
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\bin\Debug\SimpleBankSystemOOPLAB9.pdb
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\obj\Debug\SimpleBankSystemOOPLAB9.csproj.AssemblyReference.cache
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\obj\Debug\SimpleBankSystemOOPLAB9.csproj.CoreCompileInputs.cache
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\obj\Debug\SimpleBankSystemOOPLAB9.exe
+C:\Users\zal hasmi\source\repos\SimpleBankSystemOOPLAB9\SimpleBankSystemOOPLAB9\obj\Debug\SimpleBankSystemOOPLAB9.pdb

@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|c:\\users\\zal hasmi\\source\\repos\\simplebanksystemooplab9\\simplebanksystemooplab9\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|solutionrelative:simplebanksystemooplab9\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|c:\\users\\zal hasmi\\source\\repos\\simplebanksystemooplab9\\simplebanksystemooplab9\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|solutionrelative:simplebanksystemooplab9\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|c:\\users\\zal hasmi\\source\\repos\\simplebanksystemooplab9\\simplebanksystemooplab9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|solutionrelative:simplebanksystemooplab9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|c:\\users\\zal hasmi\\source\\repos\\simplebanksystemooplab9\\simplebanksystemooplab9\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F89CA544-8295-4A30-AA26-389A62BB807B}|SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9.csproj|solutionrelative:simplebanksystemooplab9\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\Transaction.cs",
+              "RelativeDocumentMoniker": "SimpleBankSystemOOPLAB9\\Transaction.cs",
+              "ToolTip": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\Transaction.cs",
+              "RelativeToolTip": "SimpleBankSystemOOPLAB9\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:36:19.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\Customer.cs",
+              "RelativeDocumentMoniker": "SimpleBankSystemOOPLAB9\\Customer.cs",
+              "ToolTip": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\Customer.cs",
+              "RelativeToolTip": "SimpleBankSystemOOPLAB9\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:35:25.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\BankAccount.cs",
+              "RelativeDocumentMoniker": "SimpleBankSystemOOPLAB9\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\BankAccount.cs",
+              "RelativeToolTip": "SimpleBankSystemOOPLAB9\\BankAccount.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:31:26.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleBankSystemOOPLAB9\\Program.cs",
+              "ToolTip": "C:\\Users\\zal hasmi\\source\\repos\\SimpleBankSystemOOPLAB9\\SimpleBankSystemOOPLAB9\\Program.cs",
+              "RelativeToolTip": "SimpleBankSystemOOPLAB9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:29:44.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
